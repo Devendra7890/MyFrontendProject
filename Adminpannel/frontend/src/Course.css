@@ -1,0 +1,233 @@
+/* .parentdiv{
+    background-color: rgb(205, 188, 221);
+    height: auto;
+    display: flex;
+    background-color: rgba(158, 38, 98, 0);
+     
+   
+    
+}
+
+.p1{
+    width: 100px;
+    font-size: 30px;
+}
+
+
+
+
+.mainchild{
+    margin-top: 110px;
+    display: flex;
+    margin-right: 300px;
+    margin-left: -100px;
+    background-color: rgba(187, 187, 60, 0);
+  
+     
+} */
+
+.course-panel {
+  font-family: "Arial", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 20px;
+}
+
+
+.subject-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.subject-buttons button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 16px;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.subject-buttons button:hover {
+  background-color: #0056b3;
+}
+
+
+.course-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.course-card {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+  width: 250px;
+  text-align: center;
+  transition: transform 0.3s ease-in-out;
+}
+
+.course-card:hover {
+  transform: scale(1.05);
+}
+
+.course-card h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.course-card p {
+  font-size: 14px;
+  color: #777;
+}
+.mainchild {
+  display: flex;
+  flex-wrap: nowrap; 
+  gap: 15px;
+  justify-content: center;
+
+}
+
+.course-card {
+  min-width: 250px; 
+}
+
+.course-list {
+  display: flex;
+  flex-wrap: nowrap; 
+  gap: 15px;
+  justify-content: center;
+}
+
+.course-card {
+  min-width: 250px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.3s ease-in-out;
+}
+
+.course-card:hover {
+  transform: scale(1.05);
+}
+
+.course-image {
+  width: 100%;
+  height: 150px;
+  border-radius: 5px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+
+.toptext{
+    margin-left: 26px;
+    font-size: 32px;
+    font-family:'Times New Roman', Times, serif;
+    font-weight: 500;
+}
+
+.create-course-panel {
+  width: 40%;
+
+  padding: 20px;
+  background: #f8f8f8;
+  border-radius: 10px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.create-course-panel input,
+.create-course-panel,
+.create-course-panel select {
+  width: 50%;
+  margin: 10px 20px;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  margin-left: 0px;
+}
+
+
+
+.create-course-panel button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.create-course-panel button:hover {
+  background-color: #0056b3;
+}
+
+
+.container {
+  display: flex;
+  gap: 50px;
+  align-items: flex-start; 
+}
+
+.course-panel {
+  flex: 2; 
+}
+
+.create-course-panel {
+  flex: 1; 
+}
+
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: left; /* ✅ Ensures text is left-aligned */
+    max-width: 600px;
+    width: 90%;
+    position: relative;
+}
+
+.modal-details p {
+    font-size: 16px;
+    line-height: 1.6; /* ✅ Better spacing for readability */
+    margin-bottom: 10px;
+}
+
+.close-button {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-size: 20px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: black;
+}
+
+
+

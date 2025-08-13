@@ -1,0 +1,73 @@
+.maincard {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px; /* space between cards */
+  padding: 0 24px; /* left and right margin */
+}
+
+.card11 {
+  width: 260px; /* narrower than before */
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.card11:hover {
+  transform: scale(1.03);
+}
+
+.card-body {
+  padding: 16px;
+}
+
+.card-body img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.instructor,
+.rating,
+.price {
+  font-size: 0.875rem;
+  color: #666;
+  margin-bottom: 6px;
+}
+
+.price span {
+  text-decoration: line-through;
+  color: #999;
+  margin-left: 8px;
+}
+
+.tags {
+  margin-top: 8px;
+}
+
+.tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  padding: 4px 8px;
+  border-radius: 6px;
+  margin-right: 6px;
+  color: white;
+}
+
+.tag.teal {
+  background-color: #14b8a6;
+}
+
+.tag.purple {
+  background-color: #8b5cf6;
+}

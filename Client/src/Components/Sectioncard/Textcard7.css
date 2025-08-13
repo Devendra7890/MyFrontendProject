@@ -1,0 +1,118 @@
+.ctmdiv12{
+    background-color: white;
+     height: 70vh;
+    width: 88.61vw;
+    margin: auto 80px;
+    display: flex;
+}
+
+.d65{
+    margin-left: 220px;
+}
+
+.onlylastimg{
+    margin-top: 0px;
+    height: 500px;
+}
+
+
+
+
+
+
+.impact-container {
+  padding: 40px;
+  width: 38vw;
+  background-color: white;
+  font-family: Arial, sans-serif;
+  text-align: left;
+  height: 57.6vh;
+}
+
+.impact-header {
+  font-size: 20px;
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+.impact-title {
+  font-size: 28px;
+  font-weight: 800;
+  max-width: 800px;
+  margin-bottom: 30px;
+  color: #1e1e2f;
+}
+
+.impact-stats {
+  display: flex;
+  gap: 60px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.stat {
+  flex: 1;
+  min-width: 250px;
+}
+
+.stat-number {
+  font-size: 48px;
+  font-weight: bold;
+  color: #1e1e2f;
+}
+
+.stat-text {
+  font-size: 16px;
+  color: #333;
+  margin-top: 5px;
+}
+
+.read-story {
+  background-color: #7a27dc;
+  color: white;
+  padding: 10px 20px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 30px;
+}
+
+.read-story:hover {
+  background-color: #6419c2;
+}
+
+.carousel-controls {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.circle-btn {
+  width: 45px;
+  height: 45px;
+  border: none;
+  border-radius: 50%;
+  font-size: 18px;
+  background-color: #f0f0f0;
+  cursor: pointer;
+}
+
+.dots {
+  display: flex;
+  gap: 8px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #d6d6d6;
+}
+
+.dot.active {
+  background-color: #7a27dc;
+  width: 14px;
+  height: 10px;
+  border-radius: 6px;
+}

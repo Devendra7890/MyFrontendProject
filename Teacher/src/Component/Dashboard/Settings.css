@@ -1,0 +1,113 @@
+/* Form container */
+.settings-form {
+    padding: 30px;
+    width: 82vw;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Headings */
+.settings-form h2 {
+    text-align: center;
+    color: #1665d8;
+    margin-bottom: 20px;
+}
+
+.settings-form h3 {
+    margin-top: 25px;
+    margin-bottom: 10px;
+    color: #222;
+    font-size: 17px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 4px;
+}
+
+/* Labels and Inputs */
+.settings-form label {
+    display: block;
+    margin-bottom: 15px;
+    font-size: 14px;
+    color: #444;
+}
+
+/* Select, checkbox */
+.settings-form select,
+.settings-form input[type="checkbox"] {
+    margin-top: 6px;
+
+
+}
+
+/* Select Dropdown */
+.settings-form select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.check {
+
+    top: 0;
+    margin-left: 0px;
+
+    width: 50px;
+
+}
+
+.textt {
+    margin-top: -29px;
+
+    width: 250px;
+}
+
+/* Checkbox inline style */
+.settings-form input[type="checkbox"] {
+    margin-right: 2px;
+    transform: scale(1.1);
+}
+
+/* Submit Button */
+.settings-form button[type="submit"] {
+    width: 100%;
+    background-color: #1665d8;
+    color: white;
+    padding: 12px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.settings-form button[type="submit"]:hover {
+    background-color: #0f4eb3;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .settings-form {
+        padding: 20px;
+        margin: 20px;
+    }
+
+    .settings-form h2 {
+        font-size: 20px;
+    }
+
+    .settings-form h3 {
+        font-size: 15px;
+    }
+
+    .settings-form select,
+    .settings-form button {
+        font-size: 14px;
+    }
+}
+

@@ -1,0 +1,59 @@
+.htmdiv{
+    background-color: beige;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.hero-container {
+    position: relative;
+    background-color: rgb(150, 75, 62);
+    margin: 0 auto;
+   
+}
+
+.hero-image {
+    display: block;
+    background-color: white;
+}
+
+
+.hero-text {
+    position: absolute;
+    top: 0px; 
+    left: 200px; 
+    color: black;
+    z-index: 1;
+    
+    width: 400px;
+    height: 200px;
+    padding-top: 0px;
+}
+
+.hero-text h1 {
+    font-size: 60px;
+    margin: 0 0 10px 0;
+}
+
+.hero-text .thirdtext {
+    font-size: 25px;
+    margin: 0 0 20px 0;
+}
+
+.learning-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 24px;
+    background-color: rgb(124, 12, 244);
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    width: 305px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(108, 92, 231, 0.892);
+    margin: 10px 0;
+    margin-left: -0px;
+}

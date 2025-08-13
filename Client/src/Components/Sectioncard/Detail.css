@@ -1,0 +1,93 @@
+.ctmdiv11{
+    background-color: white;
+     height: 55vh;
+    width: 88.61vw;
+    margin: auto 80px;
+    display: flex;
+}
+
+.trending-wrapper {
+  padding: 30px;
+  height: 45vh;
+  width: 85vw;
+  background-color: white;
+  font-family: Arial, sans-serif;
+}
+
+
+.heading {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.trending-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+.trending-feature {
+  flex: 1;
+  min-width: 220px;
+}
+
+.trending-category {
+  flex: 1;
+  min-width: 200px;
+}
+
+h3 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.ttext{
+    margin-right: -50px;
+}
+
+h4 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  margin-left: -166.8px;
+}
+
+.purple-link {
+  color: #7a27dc;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  font-size: 18px;
+  margin-top: 8px;
+  margin-left: 20px;
+}
+
+.purple-link:hover {
+  text-decoration: underline;
+}
+
+.learners {
+  color: #6c6c6c;
+  font-size: 14px;
+  margin: 2px 0 10px 0;
+   margin-left: 20px;
+}
+
+.trending-button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: 1.5px solid #7a27dc;
+  background-color: transparent;
+  color: #7a27dc;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.2s ease;
+}
+
+.trending-button:hover {
+  background-color: #7a27dc;
+  color: white;
+}

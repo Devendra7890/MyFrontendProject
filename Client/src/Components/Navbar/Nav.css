@@ -1,0 +1,227 @@
+/* Nav.css */
+
+/* Base Styles */
+.container-fluid {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: relative;
+    z-index: 100;
+}
+
+.logo {
+    height: 40px;
+}
+
+.explore button {
+    background: none;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 0.5rem 1rem;
+}
+
+/* Search Bar */
+.search-container {
+    position: relative;
+    flex-grow: 1;
+    max-width: 600px;
+    margin:  0 2rem;
+   
+}
+
+.search-input {
+    width: 90%;
+    padding: 0.75rem 1rem 0.75rem 2.5rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.search-icon {
+    position: absolute;
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #666;
+}
+
+/* Navigation Links */
+.top-right-nav {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.top-right-nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+/* Teach Button */
+.top-right-nav button {
+    background: none;
+    border: none;
+    padding: 0;
+}
+
+.top-right-nav button a {
+    color: #333;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.top-right-nav button a:hover {
+    color: #5624d0;
+}
+
+/* Login/Signup Buttons */
+.login-btn, .signup-btn {
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.login-btn {
+    background: none;
+    border: 1px solid #333;
+    color: #333;
+}
+
+.signup-btn {
+    background-color: #333;
+    border: 1px solid #333;
+    color: white;
+}
+
+/* Icons */
+.nav-icon {
+    font-size: 1.2rem;
+    color: #333;
+    cursor: pointer;
+}
+
+/* Mobile Menu Toggle */
+.mobile-menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* Auth Modal */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.auth-modal {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 400px;
+    position: relative;
+}
+
+.auth-modal h2 {
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.modal-input {
+    width: 100%;
+    padding: 0.75rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.forgot-password {
+    display: block;
+    text-align: right;
+    color: #5624d0;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+    text-decoration: none;
+}
+
+.modal-submit-btn {
+    width: 100%;
+    padding: 0.75rem;
+    background-color: #5624d0;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 1rem;
+}
+
+.auth-toggle {
+    text-align: center;
+    color: #666;
+}
+
+.auth-toggle span {
+    color: #5624d0;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.modal-close-btn {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #666;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .top-right-nav {
+        position: fixed;
+        top: 0;
+        right: 0;
+        height: 100vh;
+        width: 70%;
+        max-width: 300px;
+        background-color: white;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 5rem 2rem;
+        box-shadow: -2px 0 10px rgba(0, 0, 0, 0.1);
+        transform: translateX(100%);
+        transition: transform 0.3s ease;
+    }
+
+    .top-right-nav.mobile-menu-active {
+        transform: translateX(0);
+    }
+
+    .mobile-menu-toggle {
+        display: block;
+        z-index: 101;
+    }
+
+    .search-container {
+        display: none;
+    }
+}

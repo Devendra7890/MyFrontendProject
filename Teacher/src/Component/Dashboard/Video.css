@@ -1,0 +1,140 @@
+.video-upload-container {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  padding: 15px;
+  background: #c9d1c9ec;
+  border-radius: 8px;
+ width: 150px;
+ height: 25px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.text-2xl{
+  margin-left: 10px;
+  background-color: #fff;
+}
+
+
+
+.svgg1{
+  
+  background-color: #ffffff00;
+}
+
+/* Topic Dropdown */
+.video-upload-container label {
+  font-weight: bold;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.video-upload-container select {
+  width: 100%;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  background: #fff;
+}
+
+.otherbtn{
+  width: 65px;
+  margin-left:65px ;
+  background-color: rgba(142, 126, 126, 0);
+  margin-top: -35.9px;
+  cursor: pointer;
+  border: none;
+}
+
+.iccon{
+
+  background-color: white;
+  font-size: 26px;
+ 
+}
+
+.video-topic-select{
+  margin-top: -37px;
+  margin-left: 50px;
+  width: 76%;
+}
+
+/* Select Video Button */
+.video-select-button {
+  background: #14559607;
+  color: rgb(201, 178, 178);
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: -10px;
+  margin-right: 100px;
+}
+
+
+
+/* Video Upload Controls */
+.video-upload-controls {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-top: -60px;
+  
+  
+}
+
+.video-upload-controls button {
+  padding: 5px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  
+  margin: 5px;
+  
+}
+
+/* Upload Video Button */
+.video-upload-button {
+  background: #28a745;
+  color: white;
+  border: none;
+}
+
+.video-upload-button:hover {
+  background: #218838;
+}
+
+/* Remove Button */
+.video-remove-button {
+  background: #dc3545;
+  color: white;
+  border: none;
+}
+
+.video-remove-button:hover {
+  background: #c82333;
+}
+
+/* Video Preview */
+.video-upload-controls video {
+  border-radius: 8px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+/* Container for buttons */
+.upload-actions {
+  display: flex;
+  justify-content: space-between; /* Spaces them evenly */
+  align-items: center;
+  gap: 15px; /* Adds spacing between buttons */
+  margin-top: 10px;
+}
+
+/* General Button Styling */
+.upload-actions button, .upload-actions select {
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  border: none;
+}

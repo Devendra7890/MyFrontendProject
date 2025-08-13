@@ -1,0 +1,76 @@
+.modal-outer{
+    background-color: rgba(33, 35, 33, 0.525);
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+}
+.modal-inner{
+    background-color: rgba(236, 235, 233, 0.973);
+    height:430px;
+    width: 500px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+
+}
+.add-table h1{
+    text-align: center;
+}
+.add-table table{    
+    text-align: start;
+    padding: 20px;
+    height:300px;
+    width: 400px;
+    /* border: 1px solid black; */
+    color: rgb(0, 0, 0);
+  
+}  
+ 
+.add-table label{
+    padding-right: 20px;
+    
+}
+.add-table button{
+    margin-top: 20px;
+    padding:5px 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+.b1{
+    background-color: rgb(103, 237, 103);
+    
+}
+.b2{
+    float: right;
+    color: white;
+    background-color: red;
+}
+
+.b3{
+    margin-left: 0px;
+    background-color: chartreuse;
+    color: black;
+    font-weight: 500;
+    height: 41px;
+    width: 105px;
+}
+
+.Tbl{
+   width: 80vw;
+    background-color: rgb(255, 255, 255);
+    margin: 0px;
+}
+
+button{
+    background-color:  rgba(206, 16, 16, 0.79);
+    color: white;
+    border-radius: 5px;
+    
+   
+}
+
